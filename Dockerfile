@@ -1,8 +1,5 @@
-# Use the official Nginx image from the Docker Hub
-FROM nginx:alpine
+FROM httpd:2.4
 
-# Copy the index.html file to the default Nginx public directory
-COPY index.html /usr/share/nginx/html/index.html
+COPY index.html /usr/local/apache2/htdocs/
 
-# Expose port 80
 EXPOSE 80
